@@ -1,37 +1,32 @@
 [
   {
-    "icon": "Blog",
-    "name": "博客",
-    "link": "https://blog.imsyy.top/"
-  },
-  {
-    "icon": "Cloud",
-    "name": "网盘",
-    "link": "https://pan.imsyy.top/"
+    "icon": "Play",
+    "name": "YouTube",
+    "link": "https://www.youtube.com"
   },
   {
     "icon": "CompactDisc",
-    "name": "音乐",
-    "link": "https://music.imsyy.top/"
+    "name": "YT Music",
+    "link": "https://music.youtube.com"
   },
   {
-    "icon": "Compass",
-    "name": "起始页",
-    "link": "https://nav.imsyy.top/"
+    "icon": "Message",
+    "name": "Discord",
+    "link": "https://discord.com/app"
   },
   {
-    "icon": "Book",
-    "name": "网址集",
-    "link": "https://web.imsyy.top/"
+    "icon": "Tv",
+    "name": "KnightTV",
+    "link": "https://knighttv.dpdns.org"
   },
   {
-    "icon": "Fire",
-    "name": "今日热榜",
-    "link": "https://hot.imsyy.top/"
+    "icon": "People",
+    "name": "Facebook",
+    "link": "https://www.facebook.com"
   },
   {
-    "icon": "LaptopCode",
-    "name": "站点监测",
-    "link": "https://status.imsyy.top/"
+    "icon": "Game",
+    "name": "HoYoLAB",
+    "link": "https://www.hoyolab.com/home"
   }
 ]
