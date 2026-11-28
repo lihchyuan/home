@@ -70,6 +70,12 @@ const siteIcon = {
   Book,
   Fire,
   LaptopCode,
+  Youtube,
+  Music,
+  Discord,
+  Tv,
+  Facebook,
+  Game,
 };
 
 // 链接跳转
