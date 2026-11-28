@@ -1,16 +1,16 @@
 [
   {
-    "icon": "Play",
+    "icon": "Youtube",
     "name": "YouTube",
     "link": "https://www.youtube.com"
   },
   {
-    "icon": "CompactDisc",
-    "name": "YT Music",
+    "icon": "Music",
+    "name": "YouTube Music",
     "link": "https://music.youtube.com"
   },
   {
-    "icon": "Message",
+    "icon": "Discord",
     "name": "Discord",
     "link": "https://discord.com/app"
   },
@@ -20,7 +20,7 @@
     "link": "https://knighttv.dpdns.org"
   },
   {
-    "icon": "People",
+    "icon": "Facebook",
     "name": "Facebook",
     "link": "https://www.facebook.com"
   },
