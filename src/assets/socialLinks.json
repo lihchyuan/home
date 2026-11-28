@@ -3,36 +3,36 @@
     "name": "Github",
     "icon": "/images/icon/github.png",
     "tip": "去 Github 看看",
-    "url": "https://undead.dpdns.org/"
+    "url": "https://github.com/"
   },
   {
     "name": "BiliBili",
     "icon": "/images/icon/bilibili.png",
     "tip": "(゜-゜)つロ 干杯 ~",
-    "url": "https://undead.dpdns.org/"
+    "url": "https://www.bilibili.com/zh-Hans"
   },
   {
-    "name": "QQ",
+    "name": "Whatsapp",
     "icon": "/images/icon/qq.png",
     "tip": "有什么事吗",
-    "url": "https://undead.dpdns.org/"
+    "url": "https://web.whatsapp.com/"
   },
   {
     "name": "Email",
     "icon": "/images/icon/email.png",
     "tip": "来封 Email ~",
-    "url": "https://undead.dpdns.org/"
+    "url": "https://gmail.com/"
   },
   {
     "name": "Twitter",
     "icon": "/images/icon/twitter.png",
     "tip": "你懂的 ~",
-    "url": "https://undead.dpdns.org/"
+    "url": "https://x.com/"
   },
   {
     "name": "Telegram",
     "icon": "/images/icon/telegram.png",
     "tip": "你懂的 ~",
-    "url": "https://undead.dpdns.org/"
+    "url": "https://web.telegram.org/"
   }
 ]
